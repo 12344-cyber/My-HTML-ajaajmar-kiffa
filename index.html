@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات إنشاء المواقع الإلكترونية | موريتانيا</title>
+    <style>
+        /* التنسيقات العامة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* الترويسة */
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* قسم المقدمة */
+        .intro {
+            padding: 60px 0;
+            background-color: white;
+            text-align: center;
+        }
+        
+        .intro h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #1a2a6c;
+        }
+        
+        .intro-text {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            text-align: justify;
+            line-height: 1.8;
+        }
+        
+        /* قسم الخدمات */
+        .services {
+            padding: 60px 0;
+            background-color: #f1f3f5;
+        }
+        
+        .services h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #1a2a6c;
+        }
+        
+        .service-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            width: 300px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-card h3 {
+            color: #1a2a6c;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .service-card p {
+            margin-bottom: 20px;
+        }
+        
+        .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #b21f1f;
+        }
+        
+        /* قسم الاتصال */
+        .contact {
+            padding: 60px 0;
+            background-color: white;
+            text-align: center;
+        }
+        
+        .contact h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #1a2a6c;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            width: 300px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        .contact-item h3 {
+            color: #1a2a6c;
+            margin-bottom: 10px;
+        }
+        
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+        }
+        
+        /* قسم الموقع */
+        .location {
+            padding: 60px 0;
+            background-color: #f1f3f5;
+            text-align: center;
+        }
+        
+        .location h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #1a2a6c;
+        }
+        
+        .map-link {
+            display: inline-block;
+            background-color: #1a2a6c;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background-color 0.3s;
+            margin-top: 20px;
+        }
+        
+        .map-link:hover {
+            background-color: #0d1b4d;
+        }
+        
+        /* التذييل */
+        footer {
+            background-color: #1a2a6c;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        /* التجاوب مع الشاشات الصغيرة */
+        @media (max-width: 768px) {
+            .service-cards, .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .service-card, .contact-item {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- الترويسة -->
+    <header>
+        <div class="container">
+            <div class="logo">موقعي الإلكتروني</div>
+            <div class="tagline">خدمات احترافية لإنشاء المواقع الإلكترونية في موريتانيا</div>
+        </div>
+    </header>
+
+    <!-- قسم المقدمة -->
+    <section class="intro">
+        <div class="container">
+            <h2>لماذا تحتاج إلى موقع إلكتروني؟</h2>
+            <div class="intro-text">
+                <p>في عصر الرقمنة الحالي، أصبح وجود موقع إلكتروني ضرورة حتمية لأي نشاط تجاري أو شخصي. موقعك الإلكتروني هو واجهتك الرقمية التي تظل متاحة على مدار الساعة، تقدم معلومات عن خدماتك، وتجذب عملاء جدد، وتبني مصداقية لعلامتك التجارية.</p>
+                <p>الموقع الإلكتروني ليس مجرد صفحة على الإنترنت، بل هو استثمار في مستقبل عملك. فهو يمكّنك من الوصول إلى جمهور أوسع، وتعزيز حضورك في السوق، وزيادة مبيعاتك، وتقديم خدمة عملاء متميزة. مع موقع إلكتروني محترف، يمكنك تحويل الزوار إلى عملاء، والعملاء إلى مروجين لخدماتك.</p>
+                <p>نحن نقدم لك حلولاً متكاملة لإنشاء موقع إلكتروني يعكس هويتك ويحقق أهدافك، بدءاً من التصميم الجذاب وحتى التسويق الفعال، كل ذلك بسعر مناسب يناسب ميزانيتك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section class="services">
+        <div class="container">
+            <h2>خدماتنا</h2>
+            <div class="service-cards">
+                <div class="service-card">
+                    <h3>موقع ويب شخصي</h3>
+                    <p>موقع ويب بسيط وأنيق يتضمن صفحة رئيسية وصفحة عني وصفحة اتصال. مثالي للأفراد والمهنيين.</p>
+                    <div class="price">300 أوقية</div>
+                </div>
+                <div class="service-card">
+                    <h3>موقع ويب أساسي</h3>
+                    <p>موقع ويب احترافي يتضمن الصفحات الأساسية مثل الرئيسية، من نحن، الخدمات، واتصل بنا. مثالي للشركات الناشئة.</p>
+                    <div class="price">400 أوقية</div>
+                </div>
+                <div class="service-card">
+                    <h3>موقع ويب متقدم</h3>
+                    <p>موقع ويب متكامل مع تصميم متجاوب، محتوى ديناميكي، ونماذج اتصال متطورة. يناسب الشركات المتوسطة.</p>
+                    <div class="price">500 أوقية</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الاتصال -->
+    <section class="contact">
+        <div class="container">
+            <h2>اتصل بنا</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>راسلنا على واتساب</h3>
+                    <p>تواصل معنا مباشرة عبر واتساب للحصول على استشارة مجانية أو لطلب خدمة.</p>
+                    <a href="https://wa.me/message/VU2AQBKCUASVA1" class="whatsapp-btn">راسلنا على واتساب</a>
+                </div>
+                <div class="contact-item">
+                    <h3>معلومات الاتصال</h3>
+                    <p>نحن متواجدون لمساعدتك في أي وقت. لا تتردد في التواصل معنا للحصول على أفضل الخدمات.</p>
+                    <p>البلد: موريتانيا</p>
+                    <p>السعر: يبدأ من 300 أوقية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الموقع -->
+    <section class="location">
+        <div class="container">
+            <h2>موقعنا على الخريطة</h2>
+            <p>يمكنك العثور على موقعنا باستخدام الخريطة التفاعلية</p>
+            <a href="https://maps.app.goo.gl/xYpWu29ktTBGb7FT6" class="map-link">عرض موقعنا على الخريطة</a>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer>
+        <div class="container">
+            <p>© 2023 خدمات إنشاء المواقع الإلكترونية | جميع الحقوق محفوظة</p>
+            <p>موريتانيا</p>
+        </div>
+    </footer>
+</body>
+</html>
